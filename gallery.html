@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Student Feedback Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Student Feedback Portal</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="feedback-form.html">Submit Feedback</a></li>
+                <li><a href="data.html">Feedback Results</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Gallery & Success Stories</h1>
+            <p class="page-subtitle">Visualizing student feedback impact and improvements</p>
+        </div>
+    </section>
+
+    <!-- Simple Image Gallery -->
+    <section class="gallery-section" style="padding: 4rem 0; background: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Campus Improvements Showcase</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <!-- Image Card 1 - YOUR CLASSROOM IMAGE -->
+                <div style="background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); transition: transform 0.3s;">
+                    <img src="images/classroom.jpg" alt="Modern classroom" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: #2c5f7c; margin-bottom: 0.5rem; font-size: 1.4rem;">Upgraded Smart Classrooms</h3>
+                        <p style="color: #666; line-height: 1.6;">Based on student feedback, we've equipped 45 classrooms with interactive displays and improved audio systems.</p>
+                    </div>
+                </div>
+
+                <!-- Image Card 2 - YOUR LIBRARY IMAGE -->
+                <div style="background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); transition: transform 0.3s;">
+                    <img src="images/library.png" alt="Library" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: #2c5f7c; margin-bottom: 0.5rem; font-size: 1.4rem;">Renovated Study Spaces</h3>
+                        <p style="color: #666; line-height: 1.6;">New collaborative learning areas and quiet zones created in response to student suggestions.</p>
+                    </div>
+                </div>
+
+                <!-- Image Card 3 - YOUR STUDENT IMAGE -->
+                <div style="background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); transition: transform 0.3s;">
+                    <img src="images/student.jpg" alt="Students studying" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: #2c5f7c; margin-bottom: 0.5rem; font-size: 1.4rem;">Enhanced Student Support</h3>
+                        <p style="color: #666; line-height: 1.6;">Extended tutoring hours and added peer mentoring programs based on your feedback.</p>
+                    </div>
+                </div>
+
+                <!-- Image Card 4 - YOUR LAB IMAGE -->
+                <div style="background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); transition: transform 0.3s;">
+                    <img src="images/lab.jpg" alt="Computer lab" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: #2c5f7c; margin-bottom: 0.5rem; font-size: 1.4rem;">State-of-the-Art Labs</h3>
+                        <p style="color: #666; line-height: 1.6;">New computer labs with latest software and hardware for hands-on learning experiences.</p>
+                    </div>
+                </div>
+
+                <!-- Image Card 5 - Online backup -->
+                <div style="background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); transition: transform 0.3s;">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=500&fit=crop&q=80" alt="Student group" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: #2c5f7c; margin-bottom: 0.5rem; font-size: 1.4rem;">Collaborative Workspaces</h3>
+                        <p style="color: #666; line-height: 1.6;">Flexible seating arrangements and team project areas designed by student input.</p>
+                    </div>
+                </div>
+
+                <!-- Image Card 6 - Online backup -->
+                <div style="background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); transition: transform 0.3s;">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&h=500&fit=crop&q=80" alt="Books and study" style="width: 100%; height: 250px; object-fit: cover;">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="color: #2c5f7c; margin-bottom: 0.5rem; font-size: 1.4rem;">Expanded Library Resources</h3>
+                        <p style="color: #666; line-height: 1.6;">Added 5,000+ digital resources and extended access hours based on student requests.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="stories-section" style="padding: 4rem 0; background: white;">
+        <div class="container">
+            <h2 class="section-title">Student Success Stories</h2>
+            <p style="text-align: center; color: #666; max-width: 700px; margin: 0 auto 3rem; font-size: 1.1rem;">Hear from students who have seen real changes through their feedback</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <!-- Story 1 -->
+                <div style="background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); text-align: center;">
+                    <div style="width: 100px; height: 100px; border-radius: 50%; overflow: hidden; margin: 0 auto 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&q=80" alt="Sarah" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3 style="color: #2c5f7c; margin-bottom: 0.5rem;">Sarah Chen</h3>
+                    <p style="color: #d4a574; font-size: 0.9rem; margin-bottom: 1rem; font-weight: 500;">Business Analytics, Year 3</p>
+                    <p style="color: #666; line-height: 1.7;">"After submitting feedback about outdated course materials, our department updated the curriculum within two months. It's amazing to see our voices create real change!"</p>
+                </div>
+
+                <!-- Story 2 -->
+                <div style="background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); text-align: center;">
+                    <div style="width: 100px; height: 100px; border-radius: 50%; overflow: hidden; margin: 0 auto 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&q=80" alt="Michael" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3 style="color: #2c5f7c; margin-bottom: 0.5rem;">Michael Rodriguez</h3>
+                    <p style="color: #d4a574; font-size: 0.9rem; margin-bottom: 1rem; font-weight: 500;">Data Science, Year 2</p>
+                    <p style="color: #666; line-height: 1.7;">"The feedback portal gave me a voice. My suggestions about lab equipment were heard, and now we have cutting-edge tools for our projects."</p>
+                </div>
+
+                <!-- Story 3 -->
+                <div style="background: white; padding: 2rem; border-radius: 16px; box-shadow: 0 4px 20px rgba(44, 95, 124, 0.1); text-align: center;">
+                    <div style="width: 100px; height: 100px; border-radius: 50%; overflow: hidden; margin: 0 auto 1.5rem;">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&q=80" alt="Priya" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3 style="color: #2c5f7c; margin-bottom: 0.5rem;">Priya Sharma</h3>
+                    <p style="color: #d4a574; font-size: 0.9rem; margin-bottom: 1rem; font-weight: 500;">Computer Science, Year 4</p>
+                    <p style="color: #666; line-height: 1.7;">"I suggested more industry collaboration, and the university established partnerships with three tech companies. This portal truly empowers students!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Student Feedback Portal</h3>
+                    <p>Empowering students to shape their educational experience through meaningful feedback and data-driven insights.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="feedback-form.html">Submit Feedback</a></li>
+                        <li><a href="data.html">View Results</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>Email: feedback@university.edu</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Office: Student Services Building</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Student Feedback Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
